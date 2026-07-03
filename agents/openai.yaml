@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meeting Transcriber"
+  short_description: "Transcribe recordings and create meeting summaries"
+  default_prompt: "Use $transcribe-meeting-summary to transcribe this recording and create a Markdown meeting summary."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meeting Transcriber"
+  short_description: "Transcribe recordings and create meeting summaries"
+  default_prompt: "Use the transcribe-meeting-summary skill to transcribe this recording and create a Markdown meeting summary."
